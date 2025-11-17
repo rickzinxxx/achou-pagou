@@ -1,0 +1,7 @@
+{
+  "name": " achou pagou",
+  "description": "Um aplicativo de autoatendimento para supermercados que permite aos clientes escanear produtos, pagar no aplicativo e sair rapidamente usando um QR code de validação, eliminando filas.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
